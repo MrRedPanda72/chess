@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "id": "chess",
+  "name": "Chess",
+  "version": "0.1.0",
+  "type": "game-pack",
+  "entry": {
+    "setup": "setup.json",
+    "script": "scripts/main.js"
+  },
+  "assets": [
+    "models/Knight.glb",
+    "models/Knight.meta.json",
+    "models/Queen.glb",
+    "models/Queen.meta.json",
+    "models/bishop.glb",
+    "models/bishop.meta.json",
+    "models/king.glb",
+    "models/king.meta.json",
+    "models/pawn.glb",
+    "models/pawn.meta.json",
+    "models/rook.glb",
+    "models/rook.meta.json"
+  ],
+  "compatibility": {
+    "engine": ">=0.1 <1.0"
+  },
+  "capabilities": {
+    "version": "1",
+    "allowed": [
+      "log"
+    ]
+  },
+  "license": "MIT",
+  "tags": []
+}

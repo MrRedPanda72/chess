@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "rendererVersion": 1,
+  "entries": {
+    "@materials/mat-1f14df78-716e-4a47-aa2e-49b739b7cba0": {
+      "inputHash": "5a2bb54c050cf2bd",
+      "file": "thumbnails/@materials/mat-1f14df78-716e-4a47-aa2e-49b739b7cba0.webp",
+      "width": 256,
+      "height": 256
+    },
+    "@materials/mat-1fa7521d-8374-4202-96e1-b9130e9f1456": {
+      "inputHash": "5a2bb54c050cf2bd",
+      "file": "thumbnails/@materials/mat-1fa7521d-8374-4202-96e1-b9130e9f1456.webp",
+      "width": 256,
+      "height": 256
+    },
+    "@materials/mat-4cf2cb3e-7272-411c-96b0-c49912f324f4": {
+      "inputHash": "5a2bb54c050cf2bd",
+      "file": "thumbnails/@materials/mat-4cf2cb3e-7272-411c-96b0-c49912f324f4.webp",
+      "width": 256,
+      "height": 256
+    },
+    "@materials/mat-982e5eea-a62c-4eb4-9b75-f67f4812be46": {
+      "inputHash": "5a2bb54c050cf2bd",
+      "file": "thumbnails/@materials/mat-982e5eea-a62c-4eb4-9b75-f67f4812be46.webp",
+      "width": 256,
+      "height": 256
+    },
+    "@materials/mat-e40428c2-caf8-4bcf-a25f-93fa010dd3c3": {
+      "inputHash": "5a2bb54c050cf2bd",
+      "file": "thumbnails/@materials/mat-e40428c2-caf8-4bcf-a25f-93fa010dd3c3.webp",
+      "width": 256,
+      "height": 256
+    },
+    "@materials/mat-f65bba64-bc8c-462c-ae2c-d604f9557733": {
+      "inputHash": "5a2bb54c050cf2bd",
+      "file": "thumbnails/@materials/mat-f65bba64-bc8c-462c-ae2c-d604f9557733.webp",
+      "width": 256,
+      "height": 256
+    },
+    "models/Knight.glb": {
+      "inputHash": "4f4684688831f83d",
+      "file": "thumbnails/models/Knight.glb.webp",
+      "width": 256,
+      "height": 256
+    },
+    "models/Queen.glb": {
+      "inputHash": "632ab209536978ca",
+      "file": "thumbnails/models/Queen.glb.webp",
+      "width": 256,
+      "height": 256
+    },
+    "models/bishop.glb": {
+      "inputHash": "d5ce58392a1b8dda",
+      "file": "thumbnails/models/bishop.glb.webp",
+      "width": 256,
+      "height": 256
+    },
+    "models/king.glb": {
+      "inputHash": "05ae7546df095d67",
+      "file": "thumbnails/models/king.glb.webp",
+      "width": 256,
+      "height": 256
+    },
+    "models/pawn.glb": {
+      "inputHash": "bea85bba7b0d3f61",
+      "file": "thumbnails/models/pawn.glb.webp",
+      "width": 256,
+      "height": 256
+    },
+    "models/rook.glb": {
+      "inputHash": "213e9fe77f118e0b",
+      "file": "thumbnails/models/rook.glb.webp",
+      "width": 256,
+      "height": 256
+    }
+  }
+}
